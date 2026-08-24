@@ -1,0 +1,147 @@
+/* Reset al navegador*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: #f1f1f1;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 540px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.13);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #192854;
+  text-align: center;
+}
+
+#contador {
+  text-align: center;
+  font-size: 13px;
+  color: #4993cc;
+  font-weight: 800;
+}
+
+/* Input + Botón */
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #4993cc;
+}
+
+.input-group button {
+  padding: 12px 20px;
+  background: #192854;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.input-group button:hover {
+  background: #4993cc;
+}
+
+/* Lista */
+#lista-tareas {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Cada tarea */
+.tarea-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 12px 16px;
+  transition: opacity 0.3s ease;
+}
+
+.tarea-texto {
+  flex: 1;
+  font-size: 15px;
+  color: #192854;
+  transition: all 0.3s ease;
+}
+
+/* Tarea completada*/
+.tarea-item.completada .tarea-texto {
+  text-decoration: line-through;
+  opacity: 0.4;
+}
+
+/* Botones de cada tarea */
+.tarea-botones {
+  display: flex;
+  gap: 6px;
+}
+
+.btn-completar {
+  padding: 6px 10px;
+  background: #6eb400;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+.btn-completar:hover {
+  background: #5c9501;
+}
+
+.btn-eliminar {
+  padding: 6px 10px;
+  background: #ff3b5c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+.btn-eliminar:hover {
+  background: #cc2244;
+}
