@@ -1,0 +1,104 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: linear-gradient(135deg, #192854, #4993cc);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 23px;
+}
+
+.container {
+  width: 100%;
+  max-width: 750px;
+  background-color: white;
+  padding: 75px;
+  border-radius: 17px;
+  box-shadow: 0 24px 55px #192854;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+h1 {
+  color: #4993cc;
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+/* Ocultar pantallas */
+.oculto {
+  display: none;
+}
+
+/* Opciones de respuesta */
+.opcion-btn {
+  width: 100%;
+  padding: 14px;
+  margin: 6px 0;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  text-align: left;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.opcion-btn:hover {
+  border-color: #4993cc;
+  background: #f0f6ff;
+}
+
+/* Feedback de respuesta */
+.opcion-btn.correcta {
+  border-color: #6eb400;
+  background: #f0fff0;
+  color: #3a7000;
+}
+
+.opcion-btn.incorrecta {
+  border-color: #ff3b5c;
+  background: #fff0f3;
+  color: #cc0022;
+}
+
+/* Barra de progreso */
+#barra-progreso {
+  background: #e0e0e0;
+  border-radius: 8px;
+  height: 8px;
+  margin: 12px 0;
+}
+
+#barra-relleno {
+  background: #4993cc;
+  border-radius: 8px;
+  height: 100%;
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+#btn-reiniciar {
+  padding: 17px;
+  color: white;
+  background: #4993cc;
+  border-radius: 11px;
+  align-items: center;
+  margin-top: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#btn-reiniciar:hover {
+  background-color: #192854;
+}

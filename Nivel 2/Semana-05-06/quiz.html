@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Interactivo</title>
+    <link rel="stylesheet" href="quiz.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Quiz Interactivo</h1>
+
+      <!-- Pantalla del quiz -->
+      <div id="pantalla-quiz">
+        <p id="progreso">Pregunta 1 de 5</p>
+        <div id="barra-progreso">
+          <div id="barra-relleno"></div>
+        </div>
+        <h2 id="texto-pregunta"></h2>
+        <div id="opciones"></div>
+        <p id="feedback"></p>
+      </div>
+
+      <!-- Pantalla de resultado — oculta al inicio -->
+      <div id="pantalla-resultado" class="oculto">
+        <h2 id="titulo-resultado"></h2>
+        <p id="puntaje-final"></p>
+        <p id="mensaje-resultado"></p>
+        <button id="btn-reiniciar">🔄 Jugar de nuevo</button>
+      </div>
+    </div>
+
+    <script src="quiz.js"></script>
+  </body>
+</html>
