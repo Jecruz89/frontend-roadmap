@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pomodoro</title>
+    <link rel="stylesheet" href="pomodoro.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🍅 Pomodoro Timer</h1>
+
+      <!-- Selector de modo -->
+      <div class="modos">
+        <button class="modo-btn active" data-tiempo="1500">Pomodoro</button>
+        <button class="modo-btn" data-tiempo="300">Descanso corto</button>
+        <button class="modo-btn" data-tiempo="900">Descanso largo</button>
+      </div>
+
+      <!-- Display del tiempo -->
+      <div class="display-tiempo">
+        <span id="tiempo">25:00</span>
+      </div>
+
+      <!-- Controles -->
+      <div class="controles">
+        <button id="btn-iniciar">▶ Iniciar</button>
+        <button id="btn-pausar" disabled>⏸ Pausar</button>
+        <button id="btn-reiniciar">↺ Reiniciar</button>
+      </div>
+
+      <!-- Contador -->
+      <p id="contador-pomodoros">🍅 Pomodoros completados: 0</p>
+    </div>
+    <script src="pomodoro.js"></script>
+  </body>
+</html>

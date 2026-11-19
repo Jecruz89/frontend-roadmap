@@ -1,0 +1,123 @@
+/* Reset al navegador*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: #d2d2d2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 540px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.13);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #192854;
+  text-align: center;
+}
+
+.modo-btn {
+  padding: 6px 10px;
+  background: #4993cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+.modo-btn:hover {
+  background: #192854;
+}
+
+#btn-iniciar {
+  padding: 6px 10px;
+  background: #6eb400;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+#btn-pausar {
+  padding: 6px 10px;
+  background: #6c032a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+#btn-reiniciar {
+  padding: 6px 10px;
+  background: #4993cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s ease;
+}
+
+#tiempo {
+  font-size: 60px;
+  color: #2d2d2d;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* El span #tiempo está dentro de .display-tiempo
+   pero no tiene estilos de bloque para centrarse */
+.display-tiempo {
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Cuando un modo está activo debe verse diferente */
+.modo-btn.active {
+  background: #192854;
+  font-weight: bold;
+}
+
+/* .modos y .controles necesitan flex para alinear los botones */
+.modos {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.controles {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+#contador-pomodoros {
+  text-align: center;
+  font-size: 14px;
+  color: #192854;
+  font-weight: 600;
+}
