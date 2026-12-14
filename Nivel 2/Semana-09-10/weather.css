@@ -1,0 +1,116 @@
+/* Reset al navegador*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background: #d2d2d2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 80px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 540px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.13);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+h1 {
+  font-size: 36px;
+  color: #4993cc;
+  text-align: center;
+}
+
+/* Input + Botón */
+.input-group {
+  display: flex;
+  gap: 8px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #4993cc;
+}
+
+.input-group button {
+  padding: 12px 20px;
+  background: #192854;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.input-group button:hover {
+  background: #4993cc;
+}
+
+/* Ocultar el resultado hasta tener datos */
+.oculto {
+  display: none;
+}
+
+/* Mensaje de estado: cargando / error */
+#estado {
+  text-align: center;
+  font-size: 14px;
+  color: #4993cc;
+  font-weight: 600;
+}
+
+/* Tarjeta de resultado */
+#resultado {
+  text-align: center;
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#resultado.oculto {
+  display: none;
+}
+
+#nombre-ciudad {
+  color: #192854;
+  font-size: 24px;
+}
+
+#temperatura {
+  font-size: 48px;
+  font-weight: bold;
+  color: #2d2d2d;
+}
+
+#detalles {
+  font-size: 14px;
+  color: #555;
+}
