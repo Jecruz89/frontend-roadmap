@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+    <link rel="stylesheet" href="weather.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>🌤️ Clima</h1>
+      <div class="input-group">
+        <input
+          type="text"
+          id="input-ciudad"
+          placeholder="Escribe una ciudad..."
+        />
+        <button id="btn-buscar">Buscar</button>
+      </div>
+      <p id="estado"></p>
+      <div id="resultado" class="oculto">
+        <h2 id="nombre-ciudad"></h2>
+        <p id="hora"></p>
+        <p id="temperatura"></p>
+        <p id="detalles"></p>
+        <div id="mapa"></div>
+      </div>
+    </div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
