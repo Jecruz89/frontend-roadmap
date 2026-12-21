@@ -8,13 +8,13 @@ Proyectos que construyo paso a paso para convertirme en desarrollador frontend.
 
 ## 📁 Nivel 2: JavaScript
 
-| Proyecto                                      | Qué demuestra                  |
-| --------------------------------------------- | ------------------------------ |
-| [Calculadora](Nivel%202/Semana-01-02)         | Funciones, DOM, validación     |
-| [To-do list](Nivel%202/Semana-03-04)          | localStorage, array methods    |
-| [Quiz](Nivel%202/Semana-05-06)                | Arrays de objetos, estado      |
-| [Pomodoro](Nivel%202/Semana-07-08)            | setInterval, Notification API  |
-| [Clima](Nivel%202/Semana-11-12-clima-modulos) | fetch, async/await, módulos ES |
+| Proyecto            | Qué demuestra                                 | Demo                                                                                            |
+| ------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------------- |
+| Calculadora         | Funciones, DOM, validación                    | [Ver demo](https://jecruz89.github.io/frontend-roadmap/Nivel%202/Semana-01-02/calculator.html)  |
+| To-do list          | localStorage, array methods                   | [Ver demo](https://jecruz89.github.io/frontend-roadmap/Nivel%202/Semana-03-04/todo.html)        |
+| Quiz                | Arrays de objetos, estado                     | [Ver demo](https://jecruz89.github.io/frontend-roadmap/Nivel%202/Semana-05-06/quiz.html)        |
+| Pomodoro            | setInterval, Notification API                 | [Ver demo](https://jecruz89.github.io/frontend-roadmap/Nivel%202/Semana-07-08/pomodoro.html)    |
+| Clima + Mapa + Ruta | fetch, módulos ES, Geolocation, Leaflet, OSRM | [Ver demo](https://jecruz89.github.io/frontend-roadmap/Nivel%202/Extra-clima-mapa/weather.html) |
 
 ## 🛠️ Tecnologías
 
