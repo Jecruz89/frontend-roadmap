@@ -6,6 +6,9 @@ const nombreCiudad = document.getElementById("nombre-ciudad");
 const temperatura = document.getElementById("temperatura");
 const detalles = document.getElementById("detalles");
 const hora = document.getElementById("hora");
+const btnUbicacion = document.getElementById("btn-ubicacion");
+const distancia = document.getElementById("distancia");
+const tarjetaMapa = document.getElementById("tarjeta-mapa");
 
 const DESCRIPCIONES = {
   0: "☀️ Despejado",
@@ -41,6 +44,7 @@ export function mostrarEstado(texto) {
 
 export function ocultarResultado() {
   resultado.classList.add("oculto");
+  tarjetaMapa.classList.add("oculto");
 }
 
 export function bloquearBoton(bloqueado) {
@@ -59,6 +63,7 @@ export function mostrarClima(
   detalles.textContent = `${descripcion} · 💧 ${relative_humidity_2m}% · 💨 ${wind_speed_10m} km/h`;
 
   resultado.classList.remove("oculto");
+  tarjetaMapa.classList.remove("oculto");
 }
 
 export function alBuscar(manejador) {
@@ -70,4 +75,12 @@ export function alBuscar(manejador) {
 
 export function mostrarHora(texto) {
   hora.textContent = `🕒 ${texto}`;
+}
+
+export function alPedirUbicacion(manejador) {
+  btnUbicacion.addEventListener("click", manejador);
+}
+
+export function mostrarDistancia(texto) {
+  distancia.textContent = texto;
 }

@@ -7,7 +7,7 @@
 
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
-  background: linear-gradient(135deg, #d2d2d2, #4993cc);
+  background: linear-gradient(180deg, #192854, #4993cc);
   min-height: 100vh;
   display: flex;
   justify-content: center;
@@ -17,11 +17,11 @@ body {
 
 .container {
   width: 100%;
-  max-width: 620px;
+  max-width: 80%;
   background: #f1f1f1;
   border-radius: 16px;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.13);
-  padding: 40px;
+  padding: 25px;
   display: flex;
   flex-direction: column;
   gap: 13px;
@@ -128,8 +128,47 @@ h1 {
 }
 
 #mapa {
-  height: 300px;
+  height: 60vh;
   width: 100%;
   border-radius: 12px;
   margin-top: 8px;
+}
+
+#btn-ubicacion {
+  padding: 10px;
+  background: #6eb400;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#btn-ubicacion:hover {
+  background: #05780a;
+}
+
+#distancia {
+  font-size: 14px;
+  color: #192854;
+  font-weight: 600;
+}
+
+#tarjeta-mapa {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+#tarjeta-mapa.oculto {
+  display: none;
+}
+
+#resultado {
+  max-width: 620px;
+  margin: 0 auto;
+  width: 100%;
 }
