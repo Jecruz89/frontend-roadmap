@@ -1,0 +1,181 @@
+#cpn-app {
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: inherit;
+}
+
+#cpn-app .cpn-titulo {
+  color: #192854;
+  margin-bottom: 12px;
+}
+
+#cpn-app button {
+  padding: 10px 16px;
+  background: #192854;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#cpn-app button:hover {
+  background: #4993cc;
+}
+
+#cpn-app #cpn-estado {
+  min-height: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4993cc;
+}
+
+#cpn-mapa {
+  height: min(750px, 80vh);
+  width: 100%;
+  border-radius: 12px;
+}
+
+#cpn-app #cpn-info {
+  font-size: 15px;
+  font-weight: 600;
+  color: #192854;
+  min-height: 22px;
+}
+
+#cpn-app #cpn-info-gps {
+  font-size: 15px;
+  font-weight: 600;
+  color: #4993cc;
+  min-height: 23px;
+}
+
+#cpn-app .cpn-aviso {
+  font-size: 12px;
+  color: #666;
+  margin-top: 8px;
+}
+
+/* Fila de botones con imagen */
+#cpn-app .cpn-puertos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+#cpn-app .cpn-puerto {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  background: #fff;
+  color: #192854;
+  border: 3px solid transparent;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+#cpn-app .cpn-puerto img {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  padding: 8px;
+  background: #fff;
+}
+
+#cpn-app .cpn-puerto span {
+  padding: 8px 6px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+#cpn-app .cpn-puerto:hover {
+  background: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+#cpn-app .cpn-puerto:focus-visible {
+  outline: 3px solid #4993cc;
+  outline-offset: 2px;
+}
+
+/* El seleccionado: va DESPUÉS del hover para que gane si empatan */
+#cpn-app .cpn-puerto.cpn-activo {
+  border-color: #4993cc;
+  background: #4993cc29;
+}
+
+/* Botón de ubicación a lo ancho */
+#cpn-app #cpn-btn-ubicacion {
+  width: 100%;
+  background: #4993cc;
+  margin-top: 20px;
+}
+
+#cpn-app #cpn-btn-ubicacion:hover {
+  background: #6eb400;
+}
+
+/* Tarjeta del clima */
+#cpn-app .cpn-oculto {
+  display: none;
+}
+
+#cpn-app #cpn-tarjeta {
+  text-align: center;
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 12px;
+}
+
+#cpn-app #cpn-nombre {
+  color: #6eb400;
+  font-size: 24px;
+  margin: 0 0 4px;
+}
+
+#cpn-app #cpn-temperatura {
+  font-size: 48px;
+  font-weight: bold;
+  color: #4993cc;
+  margin: 0;
+}
+
+#cpn-app #cpn-detalles {
+  font-size: 15px;
+  color: #192854;
+  margin: 0 0 12px;
+}
+
+#cpn-app #cpn-info {
+  border-top: 1px solid #e0e0e0;
+  padding-top: 12px;
+}
+
+#cpn-app #cpn-info-gps {
+  min-height: 0; /* antes 23px: ahora no deja hueco si no hay ubicación */
+}
+
+@media (max-width: 560px) {
+  #cpn-app .cpn-puertos {
+    gap: 8px;
+  }
+  #cpn-app .cpn-puerto span {
+    font-size: 11px;
+    padding: 6px 4px;
+  }
+}

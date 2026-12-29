@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mapa CPN</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    />
+    <link rel="stylesheet" href="cpn-mapa.css" />
+  </head>
+
+  <body>
+    <!-- Esta parte irá al widget HTML de Elementor-->
+    <div id="cpn-app">
+      <h2 class="cpn-titulo">
+        Ruta desde el Km 0 - Palacio Nacional de la Cultura
+      </h2>
+
+      <div id="cpn-puertos" class="cpn-puertos"></div>
+
+      <button id="cpn-btn-ubicacion" type="button">📍 Usar mi ubicación</button>
+      <p id="cpn-estado"></p>
+
+      <div id="cpn-tarjeta" class="cpn-oculto">
+        <h3 id="cpn-nombre"></h3>
+        <p id="cpn-temperatura"></p>
+        <p id="cpn-detalles"></p>
+        <p id="cpn-info"></p>
+        <p id="cpn-info-gps"></p>
+      </div>
+
+      <div id="cpn-mapa"></div>
+      <p class="cpn-aviso">
+        La ubicación se usa solo en tu navegador para calcular la distancia. Si
+        se calcula la ruta por carretera, tus coordenadas se envían al servicio
+        de rutas OSRM.
+      </p>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="cpn-mapa.js"></script>
+  </body>
+</html>
